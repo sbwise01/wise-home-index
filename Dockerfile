@@ -1,3 +1,4 @@
+# No functional change; retrigger PR CI on the cluster ARC runner.
 # syntax=docker/dockerfile:1
 
 # ---- Build stage -------------------------------------------------------------
